@@ -1,11 +1,1 @@
-```stl
-solid ucgen
-  facet normal 0 0 1
-    outer loop
-      vertex 0 0 0
-      vertex 10 0 0
-      vertex 0 10 0
-    endloop
-  endfacet
-endsolid
-```
+<img src="./tekir-kodcu.svg" align="right" width="380" alt="Kod yazan tekir kedi">
